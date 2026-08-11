@@ -1,0 +1,43 @@
+<svg viewBox="0 0 800 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration comparing two frame display boards, one owned and one consignment">
+  <rect width="800" height="520" fill="#F1EDE6"/>
+
+  <!-- watermark -->
+  <g opacity="0.06">
+    <circle cx="400" cy="60" r="40" fill="none" stroke="#231F20" stroke-width="8"/>
+    <circle cx="470" cy="60" r="40" fill="none" stroke="#231F20" stroke-width="8"/>
+  </g>
+
+  <!-- divider -->
+  <line x1="400" y1="90" x2="400" y2="470" stroke="#DCD5CB" stroke-width="3" stroke-dasharray="6 8"/>
+
+  <!-- LEFT BOARD: owned -->
+  <rect x="120" y="100" width="210" height="320" fill="#FFFFFF" stroke="#231F20" stroke-width="4"/>
+  <g fill="none" stroke="#231F20" stroke-width="5">
+    <circle cx="175" cy="170" r="26"/>
+    <circle cx="275" cy="170" r="26"/>
+    <circle cx="175" cy="250" r="26"/>
+    <circle cx="275" cy="250" r="26"/>
+    <circle cx="175" cy="330" r="26"/>
+    <circle cx="275" cy="330" r="26"/>
+  </g>
+  <!-- tag: owned -->
+  <circle cx="225" cy="455" r="34" fill="#231F20"/>
+  <text x="225" y="465" font-family="monospace" font-size="28" fill="#FFFFFF" text-anchor="middle">$</text>
+  <text x="225" y="60" font-family="Arial, sans-serif" font-weight="bold" font-size="24" fill="#231F20" text-anchor="middle">OWNED</text>
+
+  <!-- RIGHT BOARD: consignment -->
+  <rect x="470" y="100" width="210" height="320" fill="#FFFFFF" stroke="#D51F2B" stroke-width="4"/>
+  <g fill="none" stroke="#D51F2B" stroke-width="5">
+    <circle cx="525" cy="170" r="26"/>
+    <circle cx="625" cy="170" r="26"/>
+    <circle cx="525" cy="250" r="26"/>
+    <circle cx="625" cy="250" r="26"/>
+    <circle cx="525" cy="330" r="26"/>
+    <circle cx="625" cy="330" r="26"/>
+  </g>
+  <!-- tag: consignment (rotate arrows) -->
+  <circle cx="575" cy="455" r="34" fill="#D51F2B"/>
+  <path d="M 560 445 A 18 18 0 1 1 558 465" stroke="#FFFFFF" stroke-width="4" fill="none"/>
+  <path d="M 558 465 L 553 456 L 566 458 Z" fill="#FFFFFF"/>
+  <text x="575" y="60" font-family="Arial, sans-serif" font-weight="bold" font-size="24" fill="#D51F2B" text-anchor="middle">CONSIGNMENT</text>
+</svg>

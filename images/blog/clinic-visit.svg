@@ -1,0 +1,46 @@
+<svg viewBox="0 0 800 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a clinic exam room with an eye chart and exam chair">
+  <rect width="800" height="520" fill="#F5E4E2"/>
+
+  <!-- floor line -->
+  <line x1="0" y1="430" x2="800" y2="430" stroke="#231F20" stroke-width="3" opacity="0.4"/>
+
+  <!-- overhead light -->
+  <circle cx="620" cy="70" r="26" fill="none" stroke="#231F20" stroke-width="6"/>
+  <line x1="620" y1="96" x2="620" y2="130" stroke="#231F20" stroke-width="4"/>
+
+  <!-- eye chart panel -->
+  <rect x="130" y="70" width="260" height="330" fill="#FFFFFF" stroke="#231F20" stroke-width="6"/>
+  <g fill="#231F20">
+    <rect x="240" y="100" width="40" height="40"/>
+    <rect x="205" y="160" width="28" height="28"/>
+    <rect x="245" y="160" width="28" height="28"/>
+    <rect x="285" y="160" width="28" height="28"/>
+    <rect x="185" y="208" width="20" height="20"/>
+    <rect x="215" y="208" width="20" height="20"/>
+    <rect x="245" y="208" width="20" height="20"/>
+    <rect x="275" y="208" width="20" height="20"/>
+    <rect x="305" y="208" width="20" height="20"/>
+    <rect x="175" y="248" width="14" height="14"/>
+    <rect x="199" y="248" width="14" height="14"/>
+    <rect x="223" y="248" width="14" height="14"/>
+    <rect x="247" y="248" width="14" height="14"/>
+    <rect x="271" y="248" width="14" height="14"/>
+    <rect x="295" y="248" width="14" height="14"/>
+    <rect x="319" y="248" width="14" height="14"/>
+  </g>
+
+  <!-- exam chair (side profile) -->
+  <g>
+    <rect x="470" y="290" width="18" height="140" fill="#231F20"/>
+    <rect x="440" y="420" width="140" height="16" rx="6" fill="#231F20"/>
+    <rect x="450" y="270" width="120" height="34" rx="10" fill="#231F20"/>
+    <path d="M 470 270 L 470 150 Q 470 130 500 130 L 560 130" stroke="#231F20" stroke-width="18" fill="none" stroke-linecap="round"/>
+    <circle cx="560" cy="130" r="26" fill="#231F20"/>
+  </g>
+
+  <!-- twin lens accent -->
+  <g opacity="0.5">
+    <circle cx="700" cy="380" r="30" fill="none" stroke="#D51F2B" stroke-width="7"/>
+    <circle cx="750" cy="380" r="30" fill="none" stroke="#231F20" stroke-width="7"/>
+  </g>
+</svg>
